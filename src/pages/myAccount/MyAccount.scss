@@ -1,0 +1,53 @@
+ .my-account{
+    display: flex;
+    
+
+    .side-bar{ 
+        width: 250px;
+        background-color: rgb(37, 37, 37);
+        position: fixed;
+        height: 100vh;
+        padding: 20px;
+
+        .icons{
+            display: flex;
+            flex-direction: column;
+            gap: 40px;
+
+            .icon{
+                font-size: 20px;
+            }
+
+            .tab{
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                text-decoration: none;
+                color: white;
+
+                label{
+                    color: #746f6ff0;
+                }
+            }
+
+            .tab:hover{
+                cursor: pointer;
+
+                label{
+                    color: aliceblue;
+                }
+            }
+        }
+    } 
+
+    .account-tabs{ 
+        margin-left: 270px;
+        width: 100%;
+
+        .tab-components{
+            border: 1px solid #888888;
+            height: 100vh;
+
+        }
+    }
+ }

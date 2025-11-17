@@ -1,0 +1,58 @@
+.checkout{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding-left: 20%;
+    padding-right: 20%;
+    padding-top: 40px;
+
+    .payment-ref{
+        background-color: rgb(232, 231, 229);
+        padding: 12px;
+        padding-left: 30px;
+        padding-right: 30px;
+        display: flex;
+        justify-content: space-between;
+
+        label{
+            font-size: 0.8rem;
+            color: #838383cc;
+        }
+
+        div{
+            font-weight: 500;
+        }
+    }
+
+    .payment-mode{
+        border: 1px solid #ece9e9;
+        border-radius: 10px;
+        height: 60px;
+        display: flex;
+        align-items: center;
+        padding-left: 30px;
+        font-weight: 500;
+    }
+
+    .buttons{
+        display: flex;
+        justify-content: center;
+        gap: 50px;
+        padding: 30px;
+
+        .close{
+            width: 100px;
+            background-color: rgb(221, 174, 79);
+            border: none;
+        }
+
+        .next{
+            width: 100px;
+            background-color: rgb(24, 175, 47);
+            display: flex;
+            justify-content: center;
+            text-decoration: none;
+            color: rgb(0, 0, 0);
+        }
+    }
+}

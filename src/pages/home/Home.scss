@@ -1,0 +1,118 @@
+.home{
+    background-color: rgb(223, 223, 223);
+    .header{
+        background-color: rgba(255, 115, 0, 0.977);
+        height: 350px;
+        width: 100%;
+        padding-top: 30px; 
+
+       .header-links{
+        display: flex;
+        justify-content: space-between;
+        padding-left: 15px;
+        color: white;
+        font-weight: 400;
+
+        .left{
+            display: flex;
+            width: 40%;
+            justify-content: space-around;
+
+            a{
+                color: white;
+                text-decoration: none;
+            }
+        }
+
+        .right{
+            display: flex;
+            width: 40%;
+            justify-content: space-around;
+
+            a{
+                color: white;
+                text-decoration: none;
+            }
+        }
+       }
+
+       .header-components{
+        display: flex;
+        justify-content: center;
+        gap: 55px;
+        color: white;
+        font-size: 1.5rem;
+        font-weight: 500; 
+        margin-top: 30px;
+
+        a{
+            color: white;
+            text-decoration: none;
+        }
+
+        a:active{
+            color: white;
+            text-decoration: underline;
+        }
+
+        a:visited{
+            color: white;
+            text-decoration: underline;
+        }
+       }
+
+       .search-box{
+            display: flex;
+            justify-content: center;
+            padding-top: 50px;
+            form{
+                border: 0.1rem solid #8888;
+                border-radius: 25px;
+                display: flex;
+                height: 120px;
+                width: 75%;
+                align-self: center;
+                background-color: white;
+                padding-bottom: 17px;
+                padding-right: 17px;
+                padding-top: 17px;
+
+                input{
+                    border: none;
+                    width: 100%;
+                    border-radius: 28px;
+                    padding-left: 25px;
+                    margin-top: 0;
+                    height: 50%;
+                }
+
+                input:focus{
+                    border-color: aliceblue;
+                    outline: none;
+                }
+
+                button{
+                    border: none;
+                    border-radius: 28px;
+                    width: 15%;
+                    background-color: rgba(0, 0, 0, 0.815);
+                    color: white;
+                    height: 42%;
+                    align-self: last baseline;
+                    border-right: 17px;
+                }
+            }
+       }
+    } 
+
+    .sort{
+        display: flex;
+        justify-self: end;
+        margin-right: 2rem;
+    }
+
+    .products{
+        
+
+    }
+}

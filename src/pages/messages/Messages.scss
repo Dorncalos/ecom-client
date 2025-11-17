@@ -1,0 +1,55 @@
+.messages-page{
+    padding: 50px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+
+    .messages-type{
+        display: flex;
+        justify-content: flex-start;
+        gap: 20px;
+
+        h6{
+            padding: 5px;
+            background-color: rgb(240, 237, 239);
+            border-radius: 4px;
+        }
+
+        h6:hover{
+            cursor: pointer;
+        }
+    }
+
+
+    .message-con{
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+        border: 1px solid #c8c8c888;
+        border-radius: 5px;
+        width: 100%;
+        padding: 12px;
+
+        .details{
+            
+            .date{
+                font-size: small;
+                font-weight: 500;
+
+                .dot{
+                    color: rgb(235, 117, 13);
+                }
+            }
+
+            .heading{
+                font-weight: 600;
+            }
+        }
+
+        .content{
+            p{
+                font-weight: 600;
+            }
+        }
+    }
+}

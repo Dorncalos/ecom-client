@@ -1,0 +1,72 @@
+.payment-con{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    justify-self: center;
+    border: 1px solid #e5e4e4cc;
+    border-radius: 8px;
+    padding: 20px;
+
+    .bill{
+        display: flex;
+        justify-content: space-between;
+    }
+
+    .option-1{
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+        .phone{
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            
+            div{
+                margin-left: 10px;
+            }
+
+            input{
+                width: 300px;
+                margin-left: 10px;
+            }
+
+            button{
+                width: 100px;
+                margin-left: 10px;
+                background-color: rgba(35, 209, 35, 0.906);
+            }
+        }
+    }
+
+    .option-2{
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+
+        span{
+            margin-bottom: 10px;
+        }
+    }
+
+    .buttons{
+        display: flex;
+        gap: 20px;
+        justify-content: flex-end;
+        
+
+        .cancel{
+            background-color: rgb(125, 125, 69);
+            border: none;
+            width: 80px;
+            font-weight: 500;
+
+        }
+
+        .complete{
+            background-color: rgb(209, 117, 19);
+            border: none;
+            width: 80px;
+            font-weight: 500;
+        }
+    }
+}

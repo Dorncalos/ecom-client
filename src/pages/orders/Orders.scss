@@ -1,0 +1,27 @@
+.orders{
+    .orders-con{
+        padding: 50px;
+
+    .order-items{
+        display: flex;
+        flex-direction: column;
+        gap: 18px;
+
+        .order-categories{
+            display: flex;
+            justify-content: flex-start;
+            gap: 30px;
+
+            h6{
+                background-color: rgb(240, 240, 240);
+                padding: 5px;
+                border-radius: 4px;
+            }
+
+            h6:hover{
+                cursor: pointer;
+            }
+        }
+    }
+}
+}

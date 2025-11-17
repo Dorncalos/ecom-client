@@ -1,0 +1,60 @@
+.login{
+    position: fixed;
+    width: 400px;
+    height: 300px;
+    background-color: rgb(212, 212, 212);
+    left: 30%;
+    border-radius: 12px;
+    padding: 20px;
+    padding-top: 30px;
+
+    .inputs{
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+
+        .user-input{
+            display: flex;
+            flex-direction: column;
+            gap: 2px;
+
+            label{
+                font-weight: 500;
+            }
+
+            input{
+                height: 40px;
+                border: none;
+                padding-left: 20px;
+
+                ::placeholder{
+                    color:#bebbbb;
+                }
+            }
+
+            input:focus{
+                outline: none;
+            }
+        }
+
+        .login-button{
+            display: flex;
+            justify-content: center;
+            button{
+                width: 50%;
+                height: 40px;
+                border: none;
+                border-radius: 20px;
+                background-color: rgb(202, 101, 7);
+                color: white;
+                font-weight: 500;
+            }
+        }
+    }
+
+    .close-button{
+        position: absolute;
+        top: 20px;
+        right: 20px;
+    }
+}
